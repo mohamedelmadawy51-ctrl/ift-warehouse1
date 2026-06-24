@@ -1,0 +1,1 @@
+Upload all files to GitHub Pages. Add your app icons and link manifest/service worker in index.html.
